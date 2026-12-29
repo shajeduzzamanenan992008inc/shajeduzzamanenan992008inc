@@ -15,14 +15,17 @@
         <br />
         <strong>STUDENT · INDEPENDENT DEVELOPER · AI &amp; SYSTEMS BUILDER</strong>
         <br /><br />
-        <a href="https://github.com/shajeduzzamanenan992008inc"><img src="https://img.shields.io/badge/GITHUB%20PROFILE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — GITHUB PROFILE" /></a>
-        <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-0009--0002--9467--2133-0D0D0E?style=for-the-badge&amp;logo=orcid&amp;logoColor=A6CE39" alt="ORCID green iD icon — 0009-0002-9467-2133" /></a>
-        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/ZENODO-RESEARCH%20RECORDS-0D0D0E?style=for-the-badge&amp;logo=zenodo&amp;logoColor=1682D4" alt="Zenodo blue logo — search research records" /></a>
+
         <br /><br />
         <strong>LEARN. BUILD. VERIFY. EVOLVE.</strong>
       </td>
     </tr>
   </table>
+  <p align="center">
+    <a href="https://github.com/shajeduzzamanenan992008inc"><img src="https://img.shields.io/badge/GITHUB%20PROFILE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub profile icon" /></a>
+    <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-0009--0002--9467--2133-0D0D0E?style=for-the-badge&amp;logo=orcid&amp;logoColor=A6CE39" alt="ORCID official green iD icon" /></a>
+    <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/ZENODO-RESEARCH%20RECORDS-0D0D0E?style=for-the-badge&amp;logo=zenodo&amp;logoColor=1682D4" alt="Zenodo official blue icon — research records" /></a>
+  </p>
   <img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 </div>
 
@@ -57,13 +60,13 @@ I believe good engineering means more than making a feature work once. It means 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>NEXUS TOOLX <a href="https://github.com/shajeduzzamanenan992008inc/NEXUS-TOOLX"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
+      <h3><a href="https://github.com/shajeduzzamanenan992008inc/NEXUS-TOOLX"><img src="assets/readme/project-titles/nexus-toolx.svg" alt="NEXUS TOOLX" height="34" /></a> <a href="https://github.com/shajeduzzamanenan992008inc/NEXUS-TOOLX"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — open NEXUS TOOLX repository" /></a></h3>
       <strong>Universal AI &amp; MCP Tool Infrastructure</strong>
       <p>A platform focused on discovering, creating, connecting, verifying, and managing MCP-compatible tools through unified AI-driven workflows and tool governance.</p>
       <sub>Python · MCP · AI Orchestration · Developer Infrastructure</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>OMEGA NEX-ORA <a href="https://github.com/shajeduzzamanenan992008inc/NexOra-Database-key-Gen"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
+      <h3><a href="https://github.com/shajeduzzamanenan992008inc/NexOra-Database-key-Gen"><img src="assets/readme/project-titles/omega-nex-ora.svg" alt="OMEGA NEX-ORA" height="34" /></a> <a href="https://github.com/shajeduzzamanenan992008inc/NexOra-Database-key-Gen"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — open OMEGA NEX-ORA repository" /></a></h3>
       <strong>Database Key &amp; Project Management Platform</strong>
       <p>A platform exploring secure key workflows, project lifecycle management, reader authorization, scoped access, and an administration control plane.</p>
       <sub>Python · Flask · PostgreSQL / Supabase · REST APIs</sub>
@@ -71,13 +74,13 @@ I believe good engineering means more than making a feature work once. It means 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>VYRON-X <a href="https://github.com/shajeduzzamanenan992008inc/VYRON-X-AI-Powered-Fire-Fighting-Car"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
+      <h3><a href="https://github.com/shajeduzzamanenan992008inc/VYRON-X-AI-Powered-Fire-Fighting-Car"><img src="assets/readme/project-titles/vyron-x.svg" alt="VYRON-X" height="34" /></a> <a href="https://github.com/shajeduzzamanenan992008inc/VYRON-X-AI-Powered-Fire-Fighting-Car"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — open VYRON-X repository" /></a></h3>
       <strong>AI-assisted Fire-Fighting Robotics</strong>
       <p>An experimental fire-rescue vehicle prototype with ESP32 and Arduino firmware, safety interlocks, telemetry, and a Python command platform.</p>
       <sub>ESP32 · Arduino · Embedded C++ · Python · Robotics</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>Enan Ultra · Telegram AI Assistant <a href="https://github.com/shajeduzzamanenan992008inc/Telegram-Bot"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
+      <h3><a href="https://github.com/shajeduzzamanenan992008inc/Telegram-Bot"><img src="assets/readme/project-titles/enan-ultra.svg" alt="Enan Ultra · Telegram AI Assistant" height="34" /></a> <a href="https://github.com/shajeduzzamanenan992008inc/Telegram-Bot"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — open Enan Ultra · Telegram AI Assistant repository" /></a></h3>
       <strong>Modular, Provider-agnostic Assistant</strong>
       <p>An async Telegram assistant designed around multiple AI providers, failover, encrypted personal knowledge, and human-approved automation.</p>
       <sub>Python · AsyncIO · Telegram Bot API · AI Providers · SQLite</sub>
@@ -85,13 +88,13 @@ I believe good engineering means more than making a feature work once. It means 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>T.A.R.M.S. <a href="https://github.com/shajeduzzamanenan992008inc/T.A.R.M.S."><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
+      <h3><a href="https://github.com/shajeduzzamanenan992008inc/T.A.R.M.S."><img src="assets/readme/project-titles/tarms.svg" alt="T.A.R.M.S." height="34" /></a> <a href="https://github.com/shajeduzzamanenan992008inc/T.A.R.M.S."><img src="https://img.shields.io/badge/-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — open T.A.R.M.S. repository" /></a></h3>
       <strong>Consent-first Android Remote Support</strong>
       <p>An Android diagnostics and guided-support project built around device identity, scoped sessions, explicit consent, and a Telegram gateway.</p>
       <sub>Kotlin · Jetpack Compose · Node.js · Android Keystore</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>NexOra SMS Reader <a href="https://github.com/shajeduzzamanenan992008inc/SMS-Reader"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
+      <h3><a href="https://github.com/shajeduzzamanenan992008inc/SMS-Reader"><img src="assets/readme/project-titles/nexora-sms-reader.svg" alt="NexOra SMS Reader" height="34" /></a> <a href="https://github.com/shajeduzzamanenan992008inc/SMS-Reader"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — open NexOra SMS Reader repository" /></a></h3>
       <strong>Android MFS Payment SMS Reader</strong>
       <p>A native Android project for processing supported mobile financial service payment messages, with encrypted local storage and project-scoped synchronization.</p>
       <sub>Java · Android · AES-256-GCM · SQLite</sub>
