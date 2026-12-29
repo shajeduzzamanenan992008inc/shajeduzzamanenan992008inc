@@ -21,13 +21,11 @@
       </td>
     </tr>
   </table>
-  <p align="center">
-    <a href="https://github.com/shajeduzzamanenan992008inc"><img src="https://img.shields.io/badge/GITHUB%20PROFILE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub profile icon" /></a>
-    <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-0009--0002--9467--2133-0D0D0E?style=for-the-badge&amp;logo=orcid&amp;logoColor=A6CE39" alt="ORCID official green iD icon" /></a>
-    <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/ZENODO-RESEARCH%20RECORDS-0D0D0E?style=for-the-badge&amp;logo=zenodo&amp;logoColor=1682D4" alt="Zenodo official blue icon — research records" /></a>
-  </p>
-  <img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 </div>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shajeduzzamanenan992008inc) [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--9467--2133-0D0D0E?style=for-the-badge&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0002-9467-2133) [![Zenodo](https://img.shields.io/badge/Zenodo-Research%20Records-0D0D0E?style=for-the-badge&logo=zenodo&logoColor=1682D4)](https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22)
+
+<img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 
 ---
 
@@ -164,57 +162,89 @@ I believe good engineering means more than making a feature work once. It means 
 | **Modular architecture** | Keep responsibilities clear and make components easier to maintain and extend. |
 | **Honest engineering** | Separate working functionality from prototypes, planned features, and items that still need verification. |
 
-### Engineering workflow library
+## Engineering Workflow Library
 
-Reusable, profile-level engineering maps. Animated gold signals show active execution; blocked, denied, or failed routes deliberately remain static.
+All **13 engineering workflows are displayed below**—none are hidden inside collapsible HTML. Use the gold signal lines to follow the active route. Blocked, denied and failed routes stay static.
 
-<div align="center">
-  <strong>01 · ENGINEERING DELIVERY LIFECYCLE</strong><br/>
-  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Animated gold signal row: idea, research, design, build, verify and evolve" width="100%" />
-  <br/>
-  <strong>02 · CONNECTED INTELLIGENCE</strong><br/>
-  <img src="assets/readme/flowcharts/connected-intelligence.svg" alt="Animated connected intelligence row: user intent, orchestration, specialists, verification, delivery and improvement" width="100%" />
-</div>
+### 01 · ENGINEERING DELIVERY LIFECYCLE
 
-<details>
-  <summary><strong>Explore eleven additional engineering workflows</strong></summary>
-  <br/>
-  <div align="center">
-    <strong>03 · SOFTWARE DELIVERY</strong><br/>
-    <img src="assets/readme/flowcharts/software-delivery.svg" alt="Animated software delivery workflow: problem, requirements, architecture, implementation, test and release" width="100%" />
-    <br/>
-    <strong>04 · SECURE INTEGRATION</strong><br/>
-    <img src="assets/readme/flowcharts/secure-integration.svg" alt="Animated secure integration workflow: request, identity, permission, validation, execution and audit" width="100%" />
-    <br/>
-    <strong>05 · RESEARCH TO PROTOTYPE</strong><br/>
-    <img src="assets/readme/flowcharts/research-to-prototype.svg" alt="Animated research to prototype workflow: observe, question, research, hypothesis, prototype and evaluate" width="100%" />
-    <br/>
-    <strong>06 · RELIABILITY &amp; IMPROVEMENT</strong><br/>
-    <img src="assets/readme/flowcharts/reliability-loop.svg" alt="Animated reliability workflow: monitor, detect, triage, repair, retest and improve" width="100%" />
-    <br/>
-    <strong>07 · AI TOOL LIFECYCLE</strong><br/>
-    <img src="assets/readme/flowcharts/ai-tool-lifecycle.svg" alt="Animated AI tool lifecycle: discover, specify, implement, sandbox, verify and register" width="100%" />
-    <br/>
-    <strong>08 · API &amp; INTEGRATION</strong><br/>
-    <img src="assets/readme/flowcharts/api-integration.svg" alt="API integration workflow with animated gold connectors and a static invalid request branch" width="100%" />
-    <br/>
-    <strong>09 · ROBOTICS SAFE-CONTROL</strong><br/>
-    <img src="assets/readme/flowcharts/robotics-safe-control.svg" alt="Robotics safe-control workflow with animated gold signals and a static unsafe stop path" width="100%" />
-    <br/>
-    <strong>10 · MOBILE CONSENT &amp; SECURITY</strong><br/>
-    <img src="assets/readme/flowcharts/mobile-consent-security.svg" alt="Mobile consent and security workflow with a static denied or revoked consent path" width="100%" />
-    <br/>
-    <strong>11 · RELEASE READINESS</strong><br/>
-    <img src="assets/readme/flowcharts/release-readiness.svg" alt="Release readiness workflow with a static failed quality or security gate" width="100%" />
-    <br/>
-    <strong>12 · INCIDENT RESPONSE &amp; RECOVERY</strong><br/>
-    <img src="assets/readme/flowcharts/incident-recovery.svg" alt="Incident response workflow with a static unverified recovery route" width="100%" />
-    <br/>
-    <strong>13 · BACKUP &amp; RESTORE</strong><br/>
-    <img src="assets/readme/flowcharts/backup-restore.svg" alt="Backup and restore workflow with a static integrity failure route" width="100%" />
-  </div>
-  <p><a href="assets/readme/flowcharts/README.md">↗ View the engineering workflow asset guide</a></p>
-</details>
+![ENGINEERING DELIVERY LIFECYCLE — animated gold engineering workflow](assets/readme/flowcharts/engineering-lifecycle.svg)
+
+<sub>Idea → research → design → build → verify → evolve</sub>
+
+### 02 · CONNECTED INTELLIGENCE
+
+![CONNECTED INTELLIGENCE — animated gold engineering workflow](assets/readme/flowcharts/connected-intelligence.svg)
+
+<sub>Intent → orchestration → specialists → verification → delivery → improve</sub>
+
+### 03 · SOFTWARE DELIVERY
+
+![SOFTWARE DELIVERY — animated gold engineering workflow](assets/readme/flowcharts/software-delivery.svg)
+
+<sub>Problem → requirements → architecture → implementation → test → release</sub>
+
+### 04 · SECURE INTEGRATION
+
+![SECURE INTEGRATION — animated gold engineering workflow](assets/readme/flowcharts/secure-integration.svg)
+
+<sub>Request → identity → permission → validate → execute → audit</sub>
+
+### 05 · RESEARCH TO PROTOTYPE
+
+![RESEARCH TO PROTOTYPE — animated gold engineering workflow](assets/readme/flowcharts/research-to-prototype.svg)
+
+<sub>Observe → question → research → hypothesis → prototype → evaluate</sub>
+
+### 06 · RELIABILITY & IMPROVEMENT
+
+![RELIABILITY & IMPROVEMENT — animated gold engineering workflow](assets/readme/flowcharts/reliability-loop.svg)
+
+<sub>Monitor → detect → triage → repair → retest → improve</sub>
+
+### 07 · AI TOOL LIFECYCLE
+
+![AI TOOL LIFECYCLE — animated gold engineering workflow](assets/readme/flowcharts/ai-tool-lifecycle.svg)
+
+<sub>Discover → specify → implement → sandbox → verify → register</sub>
+
+### 08 · API & INTEGRATION
+
+![API & INTEGRATION — animated gold engineering workflow](assets/readme/flowcharts/api-integration.svg)
+
+<sub>Contract → authenticate → validate → integrate → resilience → observe</sub>
+
+### 09 · ROBOTICS SAFE-CONTROL
+
+![ROBOTICS SAFE-CONTROL — animated gold engineering workflow](assets/readme/flowcharts/robotics-safe-control.svg)
+
+<sub>Sense → classify → decide → interlock → actuate → feedback</sub>
+
+### 10 · MOBILE CONSENT & SECURITY
+
+![MOBILE CONSENT & SECURITY — animated gold engineering workflow](assets/readme/flowcharts/mobile-consent-security.svg)
+
+<sub>Purpose → disclose → consent → permission → process → revoke</sub>
+
+### 11 · RELEASE READINESS
+
+![RELEASE READINESS — animated gold engineering workflow](assets/readme/flowcharts/release-readiness.svg)
+
+<sub>Freeze → quality → security → document → approve → release</sub>
+
+### 12 · INCIDENT RESPONSE & RECOVERY
+
+![INCIDENT RESPONSE & RECOVERY — animated gold engineering workflow](assets/readme/flowcharts/incident-recovery.svg)
+
+<sub>Detect → triage → contain → recover → verify → improve</sub>
+
+### 13 · BACKUP & RESTORE
+
+![BACKUP & RESTORE — animated gold engineering workflow](assets/readme/flowcharts/backup-restore.svg)
+
+<sub>Select → snapshot → encrypt → store → restore → verify</sub>
+
+[↗ Open the workflow asset guide](assets/readme/flowcharts/README.md)
 
 <img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 
