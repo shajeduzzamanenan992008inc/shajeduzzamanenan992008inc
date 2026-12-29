@@ -1,60 +1,76 @@
 <a id="top"></a>
 
 <div align="center">
-  <img src="assets/profile-hero.svg" alt="Shajeduzzaman Enan — Student and Independent Developer" width="100%" />
-
-  <br />
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=850&color=71E8FF&center=true&vCenter=true&width=900&lines=Building+useful+software+systems;AI+%26+MCP+infrastructure;Automation+%7C+Mobile+%7C+Robotics;Learn.+Build.+Verify.+Evolve." alt="Animated tagline" />
-
-  <p>
-    <strong>STUDENT</strong> &nbsp;·&nbsp;
-    <strong>INDEPENDENT DEVELOPER</strong> &nbsp;·&nbsp;
-    <strong>AI & SYSTEMS BUILDER</strong>
-  </p>
-
-  <p>
-    <a href="https://github.com/shajeduzzamanenan992008inc">
-      <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-    </a>
-    <img src="https://img.shields.io/github/followers/shajeduzzamanenan992008inc?style=for-the-badge&logo=github&label=Followers&color=38BDF8" alt="GitHub followers" />
-    <img src="https://img.shields.io/github/stars/shajeduzzamanenan992008inc/NEXUS-TOOLX?style=for-the-badge&logo=github&label=NEXUS%20TOOLX%20Stars&color=A78BFA" alt="GitHub stars" />
-  </p>
+  <table border="2" bordercolor="#AA8529" cellpadding="12" cellspacing="0">
+    <tr>
+      <td align="center" valign="middle" width="30%">
+        <img src="assets/brand/profile-photo.jpg" alt="Shajeduzzaman Enan — personal portrait" width="220" />
+        <br />
+        <sub><strong>FOUNDER &amp; BUILDER</strong></sub>
+      </td>
+      <td align="center" valign="middle" width="70%">
+        <img src="assets/brand/banner.svg" alt="Shajeduzzaman Enan — black and gold personal brand banner" width="100%" />
+        <br />
+        <img src="assets/readme/typing.svg" alt="Building useful software systems • Exploring AI and intelligent automation • Designing connected engineering systems" width="100%" />
+        <br />
+        <strong>STUDENT · INDEPENDENT DEVELOPER · AI &amp; SYSTEMS BUILDER</strong>
+        <br /><br />
+        <a href="https://github.com/shajeduzzamanenan992008inc">GitHub</a> ·
+        <a href="https://orcid.org/0009-0002-9467-2133">ORCID 0009-0002-9467-2133</a> ·
+        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22">Zenodo records</a>
+        <br /><br />
+        <strong>LEARN. BUILD. VERIFY. EVOLVE.</strong>
+      </td>
+    </tr>
+  </table>
+  <img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 </div>
 
 <p align="center">
-  <img src="assets/profile-divider.svg" alt="" width="100%" />
+  <a href="https://github.com/shajeduzzamanenan992008inc"><img src="https://img.shields.io/badge/GitHub-Profile-FFD600?style=for-the-badge&logo=github&logoColor=050505" alt="GitHub profile" /></a>
+  <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-0009--0002--9467--2133-A6CE39?style=for-the-badge&logo=orcid&logoColor=050505" alt="ORCID iD" /></a>
+  <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/Zenodo-Research%20Records-FFD600?style=for-the-badge&logo=zenodo&logoColor=050505" alt="Zenodo records" /></a>
 </p>
 
-## About Me
+---
+
+<div align="center">
+  <img src="assets/headers/01-about-me.svg" alt="About Me" width="100%" />
+</div>
 
 Hey! I'm **Shajeduzzaman Enan** — a student and independent developer who enjoys turning ambitious ideas into practical, connected software.
 
-I explore the intersection of **artificial intelligence, developer infrastructure, automation, mobile engineering, and robotics**. My projects range from MCP-compatible AI tooling and multi-provider assistants to Android applications, automation workflows, and microcontroller-based prototypes.
+I explore the intersection of **artificial intelligence, developer infrastructure, automation, mobile engineering, and robotics**. My work spans MCP-compatible AI tooling, multi-provider assistants, Android applications, automation workflows, and microcontroller-based prototypes.
 
-I believe good engineering is more than making a feature work once. It means designing clear boundaries, connecting the complete workflow, testing important paths, and making systems safer to operate.
+I believe good engineering means more than making a feature work once. It means connecting the complete workflow, designing clear boundaries, verifying important paths, and making systems safer to operate.
+
+<div align="center">
+  <img src="assets/readme/founder.svg" alt="Founder and Builder — Shajeduzzaman Enan" width="100%" />
+  <img src="assets/readme/mission.svg" alt="Learn, create, engineer, verify, evolve" width="100%" />
+  <img src="assets/readme/pillars.svg" alt="Core engineering pillars" width="100%" />
+</div>
 
 - **I build:** AI-powered tools, automation systems, APIs, mobile apps, and hardware-integrated prototypes.
 - **I explore:** AI agents, MCP, tool orchestration, secure integrations, embedded systems, and practical product engineering.
 - **My approach:** Learn deeply, build deliberately, verify honestly, and improve continuously.
 
-<p align="center">
-  <img src="assets/profile-divider.svg" alt="" width="100%" />
-</p>
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 
-## What I'm Building
+<div align="center">
+  <img src="assets/headers/02-what-im-building.svg" alt="What I'm Building" width="100%" />
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shajeduzzamanenan992008inc/NEXUS-TOOLX">NEXUS TOOLX</a></h3>
-      <p><strong>Universal AI & MCP Tool Infrastructure</strong></p>
+      <strong>Universal AI &amp; MCP Tool Infrastructure</strong>
       <p>A platform focused on discovering, creating, connecting, verifying, and managing MCP-compatible tools through unified AI-driven workflows and tool governance.</p>
       <sub>Python · MCP · AI Orchestration · Developer Infrastructure</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shajeduzzamanenan992008inc/NexOra-Database-key-Gen">OMEGA NEX-ORA</a></h3>
-      <p><strong>Database Key &amp; Project Management Platform</strong></p>
+      <strong>Database Key &amp; Project Management Platform</strong>
       <p>A platform exploring secure key workflows, project lifecycle management, reader authorization, scoped access, and an administration control plane.</p>
       <sub>Python · Flask · PostgreSQL / Supabase · REST APIs</sub>
     </td>
@@ -62,13 +78,13 @@ I believe good engineering is more than making a feature work once. It means des
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shajeduzzamanenan992008inc/VYRON-X-AI-Powered-Fire-Fighting-Car">VYRON-X</a></h3>
-      <p><strong>AI-assisted Fire-Fighting Robotics</strong></p>
-      <p>An experimental fire-rescue vehicle prototype with firmware for ESP32 and Arduino-class boards, safety interlocks, telemetry, and a Python command platform.</p>
+      <strong>AI-assisted Fire-Fighting Robotics</strong>
+      <p>An experimental fire-rescue vehicle prototype with ESP32 and Arduino firmware, safety interlocks, telemetry, and a Python command platform.</p>
       <sub>ESP32 · Arduino · Embedded C++ · Python · Robotics</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shajeduzzamanenan992008inc/Telegram-Bot">Enan Ultra · Telegram AI Assistant</a></h3>
-      <p><strong>Modular, Provider-agnostic Assistant</strong></p>
+      <strong>Modular, Provider-agnostic Assistant</strong>
       <p>An async Telegram assistant designed around multiple AI providers, failover, encrypted personal knowledge, and human-approved automation.</p>
       <sub>Python · AsyncIO · Telegram Bot API · AI Providers · SQLite</sub>
     </td>
@@ -76,13 +92,13 @@ I believe good engineering is more than making a feature work once. It means des
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shajeduzzamanenan992008inc/T.A.R.M.S.">T.A.R.M.S.</a></h3>
-      <p><strong>Consent-first Android Remote Support</strong></p>
+      <strong>Consent-first Android Remote Support</strong>
       <p>An Android diagnostics and guided-support project built around device identity, scoped sessions, explicit consent, and a Telegram gateway.</p>
       <sub>Kotlin · Jetpack Compose · Node.js · Android Keystore</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shajeduzzamanenan992008inc/SMS-Reader">NexOra SMS Reader</a></h3>
-      <p><strong>Android MFS Payment SMS Reader</strong></p>
+      <strong>Android MFS Payment SMS Reader</strong>
       <p>A native Android project for processing supported mobile financial service payment messages, with encrypted local storage and project-scoped synchronization.</p>
       <sub>Java · Android · AES-256-GCM · SQLite</sub>
     </td>
@@ -90,51 +106,58 @@ I believe good engineering is more than making a feature work once. It means des
 </table>
 
 <p align="center">
-  <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-All%20Public%20Repositories-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore all public repositories" />
-  </a>
+  <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Public%20Repositories-FFD600?style=for-the-badge&logo=github&logoColor=050505" alt="Explore all repositories" /></a>
+</p>
+
+<img src="assets/readme/neural.svg" alt="Abstract neural network visual representing connected intelligence" width="100%" />
+
+<img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
+
+<div align="center">
+  <img src="assets/headers/03-technology-and-tools.svg" alt="Technology and Tools" width="100%" />
+</div>
+
+<p align="center">
+  <img src="assets/readme/instruments.svg" alt="Programming, developer tools, APIs, databases, and hardware" width="100%" />
+</p>
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-FFD600?style=for-the-badge&logo=python&logoColor=050505" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-FFD600?style=for-the-badge&logo=typescript&logoColor=050505" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-FFD600?style=for-the-badge&logo=javascript&logoColor=050505" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Kotlin-FFD600?style=for-the-badge&logo=kotlin&logoColor=050505" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Java-FFD600?style=for-the-badge&logo=openjdk&logoColor=050505" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-FFD600?style=for-the-badge&logo=cplusplus&logoColor=050505" alt="C++" />
+</p>
+
+**Frameworks, platforms & infrastructure**
+
+<p>
+  <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=FFD600" alt="Flask" />
+  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=FFD600" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=FFD600" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=FFD600" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=FFD600" alt="Android" />
+  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=protocols.io&logoColor=FFD600" alt="MCP" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=FFD600" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=FFD600" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=FFD600" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FFD600" alt="Linux" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions&logoColor=FFD600" alt="GitHub Actions" />
 </p>
 
 <p align="center">
-  <img src="assets/profile-divider.svg" alt="" width="100%" />
+  <img src="assets/hardware-row.svg" alt="Hardware interests including ESP32 and Arduino" width="100%" />
+  <img src="assets/readme/badges.svg" alt="AI, MCP, software engineering, automation, mobile, robotics, and embedded systems" width="100%" />
 </p>
 
-## Technology & Tools
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 
-The technologies below reflect the languages, frameworks, platforms, and integrations used across my public projects.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/MCP-6D5DFB?style=for-the-badge&logo=protocols.io&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Hardware-ESP32%20%7C%20Arduino-0F766E?style=flat-square" alt="ESP32 and Arduino" />
-  <img src="https://img.shields.io/badge/Interests-AI%20Agents%20%7C%20Automation-7C3AED?style=flat-square" alt="AI agents and automation" />
-  <img src="https://img.shields.io/badge/Focus-Security%20%7C%20Integration-DB2777?style=flat-square" alt="Security and integration" />
-</p>
-
-## Engineering Principles
+<div align="center">
+  <img src="assets/headers/04-engineering-principles.svg" alt="Engineering Principles" width="100%" />
+</div>
 
 | Principle | How I apply it |
 |---|---|
@@ -144,56 +167,79 @@ The technologies below reflect the languages, frameworks, platforms, and integra
 | **Modular architecture** | Keep responsibilities clear and make components easier to maintain and extend. |
 | **Honest engineering** | Separate working functionality from prototypes, planned features, and items that still need verification. |
 
-My usual development loop:
+### Engineering workflow
 
 <div align="center">
-  <img src="assets/build-cycle.svg" alt="Animated engineering workflow: idea, research, design, build, verify and evolve; blocked paths remain static." width="100%" />
+  <img src="assets/build-cycle.svg" alt="Idea, research, design, build, verify, and evolve workflow" width="100%" />
+  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Gold engineering lifecycle flowchart" width="100%" />
 </div>
 
+### Connected intelligence — high-level model
+
 <div align="center">
+  <img src="assets/readme/flowcharts/connected-intelligence.svg" alt="Gold flowchart showing user intent, orchestration, specialist capabilities, verification, and delivery" width="100%" />
+</div>
 
-**UNDERSTAND** &nbsp; → &nbsp; **DESIGN** &nbsp; → &nbsp; **BUILD** &nbsp; → &nbsp; **TEST** &nbsp; → &nbsp; **SECURE** &nbsp; → &nbsp; **IMPROVE**
+<img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 
+<div align="center">
+  <img src="assets/headers/05-github-activity.svg" alt="GitHub Activity" width="100%" />
 </div>
 
 <p align="center">
-  <img src="assets/profile-divider.svg" alt="" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shajeduzzamanenan992008inc&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=050505&title_color=FFD600&icon_color=EBD17A&text_color=EBD17A&border_color=AA8529" alt="GitHub profile statistics" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shajeduzzamanenan992008inc&layout=compact&hide_border=true&langs_count=8&bg_color=050505&title_color=FFD600&text_color=EBD17A&border_color=AA8529" alt="Most used languages" height="180" />
 </p>
-
-## GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shajeduzzamanenan992008inc&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub profile statistics" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shajeduzzamanenan992008inc&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages" height="180" />
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shajeduzzamanenan992008inc&hide_border=true&background=050505&ring=FFD600&fire=FFEA00&currStreakLabel=FFD600&sideLabels=EBD17A&dates=AA8529&currStreakNum=FFE04D&sideNums=FFE04D" alt="GitHub contribution streak" width="75%" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=shajeduzzamanenan992008inc&theme=transparent&hide_border=true" alt="GitHub contribution streak" width="75%" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shajeduzzamanenan992008inc&theme=react-dark&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
-</div>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shajeduzzamanenan992008inc&bg_color=050505&color=FFD600&line=AA8529&point=FFE04D&area_color=111111&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+</p>
 <p align="center"><sub>Activity cards are generated from public GitHub data by third-party services; temporary service limits or outages may affect their display.</sub></p>
 
-## Beyond the Code
+<img src="assets/readme/divider.svg" alt="" width="100%" />
+
+<div align="center">
+  <img src="assets/headers/06-beyond-the-code.svg" alt="Beyond the Code" width="100%" />
+</div>
 
 I'm a student, so learning is part of the work—not a separate phase. I enjoy science, exploring how complex systems work, experimenting with new technologies, and improving ideas through hands-on projects.
 
 The long-term goal is simple: **create technology that solves real problems, earns trust, and keeps getting better.**
 
-## Connect
+<div align="center">
+  <img src="assets/headers/07-learning-and-exploration.svg" alt="Learning and Exploration" width="100%" />
+  <img src="assets/readme/mission.svg" alt="Continuous learning and engineering mission" width="100%" />
+  <img src="assets/headers/08-current-focus.svg" alt="Current Focus" width="100%" />
+</div>
 
-The best way to explore what I'm working on is through my repositories. For questions, ideas, or collaboration, open a discussion or issue in the relevant public project.
+Current areas I am exploring:
+- AI agents, tool orchestration, and MCP infrastructure.
+- Secure software architecture and reliable automation.
+- Mobile engineering and connected application workflows.
+- Robotics, embedded systems, ESP32, and Arduino.
+- Science-led experimentation and continuous learning.
 
-<p align="center">
-  <a href="https://github.com/shajeduzzamanenan992008inc">
-    <img src="https://img.shields.io/badge/Follow%20my%20work-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work on GitHub" />
-  </a>
-  <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories">
-    <img src="https://img.shields.io/badge/Browse%20Projects-Explore-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Browse projects" />
-  </a>
-</p>
+<img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 
 <div align="center">
-  <img src="assets/profile-footer.svg" alt="Build with curiosity. Learn, design, build, verify, evolve." width="100%" />
+  <img src="assets/headers/09-connect.svg" alt="Connect" width="100%" />
+</div>
+
+For my research identity and public research outputs:
+
+<p align="center">
+  <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-View%20Researcher%20ID-A6CE39?style=for-the-badge&logo=orcid&logoColor=050505" alt="View ORCID profile" /></a>
+  <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/Zenodo-Find%20My%20Records-FFD600?style=for-the-badge&logo=zenodo&logoColor=050505" alt="Find Zenodo records" /></a>
+</p>
+
+The Zenodo link opens a creator-name search for **Shajeduzzaman Enan**; it is intentionally labelled as a records search rather than an unverified personal profile URL.
+
+For questions, ideas, or collaboration, explore my repositories or open a discussion or issue in the relevant public project.
+
+<div align="center">
+  <img src="assets/headers/10-profile-identity.svg" alt="Profile Identity" width="100%" />
+  <img src="assets/readme/footer.svg" alt="Build with curiosity — learn, design, build, verify, evolve" width="100%" />
   <p><sub>Thanks for visiting my profile. Have a great day!</sub></p>
   <p><a href="#top">Back to top ↑</a></p>
 </div>

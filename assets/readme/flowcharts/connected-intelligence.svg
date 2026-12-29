@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">Connected intelligence workflow</title><desc id="d">A conceptual flow from user intent to orchestration, specialist capabilities, verification and delivery. A failed verification path returns for revision.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#AA8529"/><stop offset=".55" stop-color="#FFE04D"/><stop offset="1" stop-color="#FFD600"/></linearGradient><style>.n{fill:#0D0D0E;stroke:#AA8529;stroke-width:2}.h{fill:#FFD600;font:700 18px Arial,sans-serif}.p{fill:#EBD17A;font:13px Arial,sans-serif}.edge{fill:none;stroke:url(#g);stroke-width:3;stroke-dasharray:8 8;animation:dash 6s linear infinite}.stop{fill:none;stroke:#AA8529;stroke-width:2;stroke-dasharray:3 7;opacity:.65}@keyframes dash{to{stroke-dashoffset:-160}}@media(prefers-reduced-motion:reduce){.edge{animation:none;stroke-dasharray:none}}</style></defs>
+<rect width="1200" height="430" rx="22" fill="#050505"/><text x="600" y="48" text-anchor="middle" class="h" font-size="22">CONNECTED INTELLIGENCE · CONCEPTUAL ARCHITECTURE</text>
+<g class="edge"><path d="M210 165H330M500 165H620M790 165H910"/></g>
+<rect class="n" x="40" y="112" width="170" height="106" rx="15"/><text class="h" x="125" y="153" text-anchor="middle">USER INTENT</text><text class="p" x="125" y="180" text-anchor="middle">Goal · Context · Scope</text>
+<rect class="n" x="330" y="112" width="170" height="106" rx="15"/><text class="h" x="415" y="153" text-anchor="middle">ORCHESTRATE</text><text class="p" x="415" y="180" text-anchor="middle">Plan · Route · Coordinate</text>
+<rect class="n" x="620" y="112" width="170" height="106" rx="15"/><text class="h" x="705" y="153" text-anchor="middle">SPECIALISTS</text><text class="p" x="705" y="180" text-anchor="middle">AI · Tools · APIs · Data</text>
+<rect class="n" x="910" y="112" width="240" height="106" rx="15"/><text class="h" x="1030" y="153" text-anchor="middle">VERIFY &amp; DELIVER</text><text class="p" x="1030" y="180" text-anchor="middle">Test · Review · Explain</text>
+<path class="edge" d="M705 218V282H415V218"/><text class="p" x="560" y="270" text-anchor="middle">Context and results return to orchestration</text>
+<path class="stop" d="M1030 218V335H705V218"/><text class="p" x="865" y="325" text-anchor="middle">Verification failed: hold delivery and revise</text>
+<text class="p" x="600" y="390" text-anchor="middle">Conceptual profile illustration — not a claim that every capability is deployed in one production system.</text>
+</svg>
