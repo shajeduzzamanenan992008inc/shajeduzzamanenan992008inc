@@ -15,9 +15,9 @@
         <br />
         <strong>STUDENT · INDEPENDENT DEVELOPER · AI &amp; SYSTEMS BUILDER</strong>
         <br /><br />
-        <a href="https://github.com/shajeduzzamanenan992008inc">GitHub</a> ·
-        <a href="https://orcid.org/0009-0002-9467-2133">ORCID 0009-0002-9467-2133</a> ·
-        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22">Zenodo records</a>
+        <a href="https://github.com/shajeduzzamanenan992008inc"><img src="https://img.shields.io/badge/GITHUB%20PROFILE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — GITHUB PROFILE" /></a>
+        <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-0009--0002--9467--2133-0D0D0E?style=for-the-badge&amp;logo=orcid&amp;logoColor=A6CE39" alt="ORCID green iD icon — 0009-0002-9467-2133" /></a>
+        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/ZENODO-RESEARCH%20RECORDS-0D0D0E?style=for-the-badge&amp;logo=zenodo&amp;logoColor=1682D4" alt="Zenodo blue logo — search research records" /></a>
         <br /><br />
         <strong>LEARN. BUILD. VERIFY. EVOLVE.</strong>
       </td>
@@ -25,12 +25,6 @@
   </table>
   <img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 </div>
-
-<p align="center">
-  <a href="https://github.com/shajeduzzamanenan992008inc"><img src="https://img.shields.io/badge/GitHub-Profile-FFD600?style=for-the-badge&logo=github&logoColor=050505" alt="GitHub profile" /></a>
-  <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-0009--0002--9467--2133-A6CE39?style=for-the-badge&logo=orcid&logoColor=050505" alt="ORCID iD" /></a>
-  <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/Zenodo-Research%20Records-FFD600?style=for-the-badge&logo=zenodo&logoColor=050505" alt="Zenodo records" /></a>
-</p>
 
 ---
 
@@ -63,13 +57,13 @@ I believe good engineering means more than making a feature work once. It means 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/shajeduzzamanenan992008inc/NEXUS-TOOLX">NEXUS TOOLX</a></h3>
+      <h3>NEXUS TOOLX <a href="https://github.com/shajeduzzamanenan992008inc/NEXUS-TOOLX"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
       <strong>Universal AI &amp; MCP Tool Infrastructure</strong>
       <p>A platform focused on discovering, creating, connecting, verifying, and managing MCP-compatible tools through unified AI-driven workflows and tool governance.</p>
       <sub>Python · MCP · AI Orchestration · Developer Infrastructure</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/shajeduzzamanenan992008inc/NexOra-Database-key-Gen">OMEGA NEX-ORA</a></h3>
+      <h3>OMEGA NEX-ORA <a href="https://github.com/shajeduzzamanenan992008inc/NexOra-Database-key-Gen"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
       <strong>Database Key &amp; Project Management Platform</strong>
       <p>A platform exploring secure key workflows, project lifecycle management, reader authorization, scoped access, and an administration control plane.</p>
       <sub>Python · Flask · PostgreSQL / Supabase · REST APIs</sub>
@@ -77,13 +71,13 @@ I believe good engineering means more than making a feature work once. It means 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/shajeduzzamanenan992008inc/VYRON-X-AI-Powered-Fire-Fighting-Car">VYRON-X</a></h3>
+      <h3>VYRON-X <a href="https://github.com/shajeduzzamanenan992008inc/VYRON-X-AI-Powered-Fire-Fighting-Car"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
       <strong>AI-assisted Fire-Fighting Robotics</strong>
       <p>An experimental fire-rescue vehicle prototype with ESP32 and Arduino firmware, safety interlocks, telemetry, and a Python command platform.</p>
       <sub>ESP32 · Arduino · Embedded C++ · Python · Robotics</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/shajeduzzamanenan992008inc/Telegram-Bot">Enan Ultra · Telegram AI Assistant</a></h3>
+      <h3>Enan Ultra · Telegram AI Assistant <a href="https://github.com/shajeduzzamanenan992008inc/Telegram-Bot"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
       <strong>Modular, Provider-agnostic Assistant</strong>
       <p>An async Telegram assistant designed around multiple AI providers, failover, encrypted personal knowledge, and human-approved automation.</p>
       <sub>Python · AsyncIO · Telegram Bot API · AI Providers · SQLite</sub>
@@ -91,13 +85,13 @@ I believe good engineering means more than making a feature work once. It means 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/shajeduzzamanenan992008inc/T.A.R.M.S.">T.A.R.M.S.</a></h3>
+      <h3>T.A.R.M.S. <a href="https://github.com/shajeduzzamanenan992008inc/T.A.R.M.S."><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
       <strong>Consent-first Android Remote Support</strong>
       <p>An Android diagnostics and guided-support project built around device identity, scoped sessions, explicit consent, and a Telegram gateway.</p>
       <sub>Kotlin · Jetpack Compose · Node.js · Android Keystore</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/shajeduzzamanenan992008inc/SMS-Reader">NexOra SMS Reader</a></h3>
+      <h3>NexOra SMS Reader <a href="https://github.com/shajeduzzamanenan992008inc/SMS-Reader"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — OPEN REPOSITORY" /></a></h3>
       <strong>Android MFS Payment SMS Reader</strong>
       <p>A native Android project for processing supported mobile financial service payment messages, with encrypted local storage and project-scoped synchronization.</p>
       <sub>Java · Android · AES-256-GCM · SQLite</sub>
@@ -106,7 +100,7 @@ I believe good engineering means more than making a feature work once. It means 
 </table>
 
 <p align="center">
-  <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Public%20Repositories-FFD600?style=for-the-badge&logo=github&logoColor=050505" alt="Explore all repositories" /></a>
+  <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — EXPLORE ALL REPOSITORIES" /></a>
 </p>
 
 <img src="assets/readme/neural.svg" alt="Abstract neural network visual representing connected intelligence" width="100%" />
@@ -167,18 +161,39 @@ I believe good engineering means more than making a feature work once. It means 
 | **Modular architecture** | Keep responsibilities clear and make components easier to maintain and extend. |
 | **Honest engineering** | Separate working functionality from prototypes, planned features, and items that still need verification. |
 
-### Engineering workflow
+### Engineering workflow library
+
+Reusable, profile-level engineering maps. Animated gold signals show active execution; blocked, denied, or failed routes deliberately remain static.
 
 <div align="center">
-  <strong>ENGINEERING DELIVERY LIFECYCLE</strong><br/>
-  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Animated gold workflow: idea, research, design, build, verify, evolve; blocked checks remain static" width="100%" />
+  <strong>01 · ENGINEERING DELIVERY LIFECYCLE</strong><br/>
+  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Animated gold signal row: idea, research, design, build, verify and evolve" width="100%" />
+  <br/>
+  <strong>02 · CONNECTED INTELLIGENCE</strong><br/>
+  <img src="assets/readme/flowcharts/connected-intelligence.svg" alt="Animated connected intelligence row: user intent, orchestration, specialists, verification, delivery and improvement" width="100%" />
 </div>
 
-### Connected intelligence — high-level model
-
-<div align="center">
-  <img src="assets/readme/flowcharts/connected-intelligence.svg" alt="Gold flowchart showing user intent, orchestration, specialist capabilities, verification, and delivery" width="100%" />
-</div>
+<details>
+  <summary><strong>Explore five additional engineering workflows</strong></summary>
+  <br/>
+  <div align="center">
+    <strong>03 · SOFTWARE DELIVERY</strong><br/>
+    <img src="assets/readme/flowcharts/software-delivery.svg" alt="Animated software delivery workflow: problem, requirements, architecture, implementation, test and release" width="100%" />
+    <br/>
+    <strong>04 · SECURE INTEGRATION</strong><br/>
+    <img src="assets/readme/flowcharts/secure-integration.svg" alt="Animated secure integration workflow: request, identity, permission, validation, execution and audit" width="100%" />
+    <br/>
+    <strong>05 · RESEARCH TO PROTOTYPE</strong><br/>
+    <img src="assets/readme/flowcharts/research-to-prototype.svg" alt="Animated research to prototype workflow: observe, question, research, hypothesis, prototype and evaluate" width="100%" />
+    <br/>
+    <strong>06 · RELIABILITY &amp; IMPROVEMENT</strong><br/>
+    <img src="assets/readme/flowcharts/reliability-loop.svg" alt="Animated reliability workflow: monitor, detect, triage, repair, retest and improve" width="100%" />
+    <br/>
+    <strong>07 · AI TOOL LIFECYCLE</strong><br/>
+    <img src="assets/readme/flowcharts/ai-tool-lifecycle.svg" alt="Animated AI tool lifecycle: discover, specify, implement, sandbox, verify and register" width="100%" />
+  </div>
+  <p><a href="assets/readme/flowcharts/README.md">↗ View the engineering workflow asset guide</a></p>
+</details>
 
 <img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
 
@@ -190,13 +205,13 @@ I believe good engineering means more than making a feature work once. It means 
   <table>
     <tr>
       <td align="center" valign="top" width="50%">
-        <strong>PROFILE STATISTICS</strong><br/>
+        <a href="https://github.com/shajeduzzamanenan992008inc"><img src="https://img.shields.io/badge/GITHUB%20PROFILE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — GITHUB PROFILE" /></a><br/><strong>PROFILE STATISTICS</strong><br/>
         <a href="https://github.com/shajeduzzamanenan992008inc">
           <img src="https://github-stats-extended.vercel.app/api?username=shajeduzzamanenan992008inc&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true&amp;bg_color=050505&amp;title_color=FFD600&amp;icon_color=EBD17A&amp;text_color=EBD17A&amp;border_color=AA8529&amp;card_width=440" alt="GitHub profile statistics: repositories, stars, commits and rank" width="100%" />
         </a>
       </td>
       <td align="center" valign="top" width="50%">
-        <strong>MOST USED LANGUAGES</strong><br/>
+        <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20REPOSITORIES-181717?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub icon — VIEW REPOSITORIES" /></a><br/><strong>MOST USED LANGUAGES</strong><br/>
         <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories">
           <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shajeduzzamanenan992008inc&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;bg_color=050505&amp;title_color=FFD600&amp;text_color=EBD17A&amp;border_color=AA8529&amp;card_width=440" alt="Most used programming languages across public repositories" width="100%" />
         </a>
@@ -243,8 +258,8 @@ Current areas I am exploring:
 For my research identity and public research outputs:
 
 <p align="center">
-  <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-View%20Researcher%20ID-A6CE39?style=for-the-badge&logo=orcid&logoColor=050505" alt="View ORCID profile" /></a>
-  <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/Zenodo-Find%20My%20Records-FFD600?style=for-the-badge&logo=zenodo&logoColor=050505" alt="Find Zenodo records" /></a>
+  <a href="https://orcid.org/0009-0002-9467-2133"><img src="https://img.shields.io/badge/ORCID-0009--0002--9467--2133-0D0D0E?style=for-the-badge&amp;logo=orcid&amp;logoColor=A6CE39" alt="ORCID green iD icon — 0009-0002-9467-2133" /></a>
+  <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Shajeduzzaman%20Enan%22"><img src="https://img.shields.io/badge/ZENODO-RESEARCH%20RECORDS-0D0D0E?style=for-the-badge&amp;logo=zenodo&amp;logoColor=1682D4" alt="Zenodo blue logo — search research records" /></a>
 </p>
 
 The Zenodo link opens a creator-name search for **Shajeduzzaman Enan**; it is intentionally labelled as a records search rather than an unverified personal profile URL.
@@ -255,5 +270,5 @@ For questions, ideas, or collaboration, explore my repositories or open a discus
   <img src="assets/headers/10-profile-identity.svg" alt="Profile Identity" width="100%" />
   <img src="assets/readme/footer.svg" alt="Build with curiosity — learn, design, build, verify, evolve" width="100%" />
   <p><sub>Thanks for visiting my profile. Have a great day!</sub></p>
-  <p><a href="#top">Back to top ↑</a></p>
+  <p><a href="#top">⬆️ Back to top</a></p>
 </div>

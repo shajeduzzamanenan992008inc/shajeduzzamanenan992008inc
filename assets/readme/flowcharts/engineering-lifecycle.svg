@@ -1,105 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Animated gold engineering lifecycle</title>
-  <desc id="desc">Six engineering stages connected by moving gold signals: idea, research, design, build, verify, and evolve. A failed or blocked check follows a static hold and revise path.</desc>
-  <defs>
-    <linearGradient id="goldFlow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#AA8529"/>
-      <stop offset=".48" stop-color="#FFE04D"/>
-      <stop offset="1" stop-color="#FFD600"/>
-    </linearGradient>
-    <linearGradient id="goldEdge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#AA8529" stop-opacity=".25"/>
-      <stop offset=".5" stop-color="#FFD600"/>
-      <stop offset="1" stop-color="#AA8529" stop-opacity=".25"/>
-    </linearGradient>
-    <filter id="goldGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <marker id="staticArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-      <path d="M0 0L8 4L0 8Z" fill="#AA8529"/>
-    </marker>
-    <style>
-      .bg{fill:#050505}
-      .frame{fill:none;stroke:#AA8529;stroke-opacity:.48;stroke-width:1}
-      .eyebrow{fill:#EBD17A;font:600 12px Arial,sans-serif;letter-spacing:3px}
-      .heading{fill:#FFD600;font:700 23px Arial,sans-serif;letter-spacing:2px}
-      .node{fill:#0D0D0E;stroke:#AA8529;stroke-width:1.8}
-      .nodeHot{stroke:#FFD600;stroke-width:2.2}
-      .num{fill:#AA8529;font:700 12px Arial,sans-serif;letter-spacing:1.5px}
-      .label{fill:#FFE04D;font:700 17px Arial,sans-serif;letter-spacing:1px}
-      .detail{fill:#EBD17A;font:12px Arial,sans-serif}
-      .track{fill:none;stroke:#AA8529;stroke-opacity:.55;stroke-width:3;stroke-linecap:round}
-      .signal{fill:none;stroke:url(#goldFlow);stroke-width:3.2;stroke-linecap:round;stroke-dasharray:7 13;animation:signalTravel 2.6s linear infinite;filter:url(#goldGlow)}
-      .signal2{animation-delay:-1.3s}
-      .pulse{fill:#FFE04D;filter:url(#goldGlow)}
-      .blocked{fill:none;stroke:#AA8529;stroke-width:2;stroke-dasharray:4 8;opacity:.75;marker-end:url(#staticArrow)}
-      .blockedBox{fill:#111111;stroke:#AA8529;stroke-width:1.5}
-      .blockedText{fill:#EBD17A;font:700 13px Arial,sans-serif;letter-spacing:1px}
-      .footer{fill:#AA8529;font:600 11px Arial,sans-serif;letter-spacing:2.5px}
-      @keyframes signalTravel{to{stroke-dashoffset:-160}}
-      @media(prefers-reduced-motion:reduce){.signal{animation:none;stroke-dasharray:none}.pulse{display:none}}
-    </style>
-  </defs>
-  <rect class="bg" width="1200" height="420" rx="24"/>
-  <rect class="frame" x="18" y="18" width="1164" height="384" rx="18"/>
-  <path d="M42 78H1158" stroke="#AA8529" stroke-opacity=".28"/>
-  <text class="eyebrow" x="600" y="48" text-anchor="middle">A PRACTICAL ENGINEERING METHOD</text>
-  <text class="heading" x="600" y="68" text-anchor="middle">ENGINEERING LIFECYCLE</text>
-
-  <path class="track" d="M200 166H236 M400 166H436 M600 166H636 M800 166H836 M1000 166H1036"/>
-  <path class="signal" d="M200 166H236 M400 166H436 M600 166H636 M800 166H836 M1000 166H1036"/>
-
-  <circle class="pulse" r="4"><animateMotion dur="1.15s" repeatCount="indefinite" path="M200 166H236"/></circle>
-  <circle class="pulse" r="4"><animateMotion dur="1.15s" begin="-.25s" repeatCount="indefinite" path="M400 166H436"/></circle>
-  <circle class="pulse" r="4"><animateMotion dur="1.15s" begin="-.5s" repeatCount="indefinite" path="M600 166H636"/></circle>
-  <circle class="pulse" r="4"><animateMotion dur="1.15s" begin="-.75s" repeatCount="indefinite" path="M800 166H836"/></circle>
-  <circle class="pulse" r="4"><animateMotion dur="1.15s" begin="-1s" repeatCount="indefinite" path="M1000 166H1036"/></circle>
-
-  <g>
-    <rect class="node" x="36" y="116" width="164" height="100" rx="14"/>
-    <text class="num" x="54" y="139">01 / DISCOVER</text>
-    <text class="label" x="118" y="169" text-anchor="middle">IDEA</text>
-    <text class="detail" x="118" y="192" text-anchor="middle">Define the problem</text>
-  </g>
-  <g>
-    <rect class="node" x="236" y="116" width="164" height="100" rx="14"/>
-    <text class="num" x="254" y="139">02 / UNDERSTAND</text>
-    <text class="label" x="318" y="169" text-anchor="middle">RESEARCH</text>
-    <text class="detail" x="318" y="192" text-anchor="middle">Check context &amp; evidence</text>
-  </g>
-  <g>
-    <rect class="node" x="436" y="116" width="164" height="100" rx="14"/>
-    <text class="num" x="454" y="139">03 / ARCHITECT</text>
-    <text class="label" x="518" y="169" text-anchor="middle">DESIGN</text>
-    <text class="detail" x="518" y="192" text-anchor="middle">Plan interfaces &amp; risks</text>
-  </g>
-  <g>
-    <rect class="node" x="636" y="116" width="164" height="100" rx="14"/>
-    <text class="num" x="654" y="139">04 / IMPLEMENT</text>
-    <text class="label" x="718" y="169" text-anchor="middle">BUILD</text>
-    <text class="detail" x="718" y="192" text-anchor="middle">Integrate the system</text>
-  </g>
-  <g>
-    <rect class="node nodeHot" x="836" y="116" width="164" height="100" rx="14"/>
-    <text class="num" x="854" y="139">05 / QUALITY</text>
-    <text class="label" x="918" y="169" text-anchor="middle">VERIFY</text>
-    <text class="detail" x="918" y="192" text-anchor="middle">Test · review · validate</text>
-  </g>
-  <g>
-    <rect class="node" x="1036" y="116" width="128" height="100" rx="14"/>
-    <text class="num" x="1052" y="139">06 / IMPROVE</text>
-    <text class="label" x="1100" y="169" text-anchor="middle">EVOLVE</text>
-    <text class="detail" x="1100" y="192" text-anchor="middle">Learn &amp; refine</text>
-  </g>
-
-  <path class="blocked" d="M918 216V274H790"/>
-  <rect class="blockedBox" x="430" y="250" width="360" height="58" rx="12"/>
-  <text class="blockedText" x="610" y="274" text-anchor="middle">BLOCKED / FAILED CHECK</text>
-  <text class="detail" x="610" y="293" text-anchor="middle">HOLD DELIVERY · DIAGNOSE · REVISE</text>
-
-  <path d="M42 344H1158" stroke="url(#goldEdge)" stroke-width="1.5"/>
-  <text class="footer" x="600" y="372" text-anchor="middle">LEARN  •  BUILD  •  VERIFY  •  EVOLVE</text>
-  <text class="eyebrow" x="600" y="390" text-anchor="middle" font-size="9">MOTION ON APPROVED FLOW · STATIC SAFETY BRANCH</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="448" viewBox="0 0 1400 448" role="img" aria-labelledby="title desc">
+<title id="title">Engineering Delivery Lifecycle</title><desc id="desc">Idea, research, design, build, verify and evolve. Every active horizontal connector has moving gold dash signals and traveling gold packets. Failed checks remain static.</desc>
+<defs><linearGradient id="goldRail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#AA8529"/><stop offset=".48" stop-color="#FFE04D"/><stop offset="1" stop-color="#FFD600"/></linearGradient><filter id="goldGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="blockedArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#AA8529"/></marker><style>
+.bg{fill:#050505}.frame{fill:none;stroke:#AA8529;stroke-opacity:.52;stroke-width:1}.kicker{fill:#EBD17A;font:600 12px Arial,sans-serif;letter-spacing:3px}.heading{fill:#FFD600;font:700 23px Arial,sans-serif;letter-spacing:2px}.node{fill:#0D0D0E;stroke:#AA8529;stroke-width:1.8}.node.highlight{stroke:#FFD600;stroke-width:2.3}.num{fill:#AA8529;font:700 11px Arial,sans-serif;letter-spacing:1.1px}.label{fill:#FFE04D;font:700 16px Arial,sans-serif;letter-spacing:.6px}.detail{fill:#EBD17A;font:12px Arial,sans-serif}.rail{fill:none;stroke:#AA8529;stroke-opacity:.72;stroke-width:3;stroke-linecap:round}.moving{fill:none;stroke:url(#goldRail);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:5 8;filter:url(#goldGlow)}.traveler{fill:#FFE04D;filter:url(#goldGlow)}.traveler.secondary{fill:#FFD600}.blocked{fill:none;stroke:#AA8529;stroke-width:2;stroke-dasharray:3 7;opacity:.85;marker-end:url(#blockedArrow)}.blockedBox{fill:#111111;stroke:#AA8529;stroke-width:1.5}.blockedTitle{fill:#EBD17A;font:700 13px Arial,sans-serif;letter-spacing:1.4px}.blockedText{fill:#AA8529;font:12px Arial,sans-serif}.feedbackRail{fill:none;stroke:#AA8529;stroke-opacity:.4;stroke-width:2.5}.feedback{fill:none;stroke:#FFD600;stroke-width:3;stroke-dasharray:5 8;filter:url(#goldGlow)}.feedbackLabel{fill:#EBD17A;font:11px Arial,sans-serif}.footer{fill:#AA8529;font:600 10px Arial,sans-serif;letter-spacing:2.5px}
+</style></defs>
+<rect class="bg" width="1400" height="448" rx="24"/><rect class="frame" x="18" y="18" width="1364" height="412" rx="18"/><path d="M42 88H1358" stroke="#AA8529" stroke-opacity=".28"/>
+<text class="kicker" x="700" y="45" text-anchor="middle">PERSONAL ENGINEERING FRAMEWORK</text><text class="heading" x="700" y="73" text-anchor="middle">ENGINEERING DELIVERY LIFECYCLE</text>
+<path class="rail" d="M205 198H254"/>
+<path class="moving" d="M205 198H254"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="0.82s" begin="-0.00s" repeatCount="indefinite"/></path>
+<circle class="traveler" cx="209" cy="198" r="5"><animate attributeName="cx" values="209;250" dur="0.95s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;1;0.25" dur="0.95s" begin="-0.00s" repeatCount="indefinite"/></circle>
+<circle class="traveler secondary" cx="209" cy="198" r="3.3"><animate attributeName="cx" values="209;250" dur="0.95s" begin="-0.45s" repeatCount="indefinite"/></circle>
+<path class="rail" d="M440 198H489"/>
+<path class="moving" d="M440 198H489"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="0.82s" begin="-0.17s" repeatCount="indefinite"/></path>
+<circle class="traveler" cx="444" cy="198" r="5"><animate attributeName="cx" values="444;485" dur="0.95s" begin="-0.17s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;1;0.25" dur="0.95s" begin="-0.17s" repeatCount="indefinite"/></circle>
+<circle class="traveler secondary" cx="444" cy="198" r="3.3"><animate attributeName="cx" values="444;485" dur="0.95s" begin="-0.62s" repeatCount="indefinite"/></circle>
+<path class="rail" d="M675 198H724"/>
+<path class="moving" d="M675 198H724"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="0.82s" begin="-0.34s" repeatCount="indefinite"/></path>
+<circle class="traveler" cx="679" cy="198" r="5"><animate attributeName="cx" values="679;720" dur="0.95s" begin="-0.34s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;1;0.25" dur="0.95s" begin="-0.34s" repeatCount="indefinite"/></circle>
+<circle class="traveler secondary" cx="679" cy="198" r="3.3"><animate attributeName="cx" values="679;720" dur="0.95s" begin="-0.79s" repeatCount="indefinite"/></circle>
+<path class="rail" d="M910 198H959"/>
+<path class="moving" d="M910 198H959"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="0.82s" begin="-0.51s" repeatCount="indefinite"/></path>
+<circle class="traveler" cx="914" cy="198" r="5"><animate attributeName="cx" values="914;955" dur="0.95s" begin="-0.51s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;1;0.25" dur="0.95s" begin="-0.51s" repeatCount="indefinite"/></circle>
+<circle class="traveler secondary" cx="914" cy="198" r="3.3"><animate attributeName="cx" values="914;955" dur="0.95s" begin="-0.96s" repeatCount="indefinite"/></circle>
+<path class="rail" d="M1145 198H1194"/>
+<path class="moving" d="M1145 198H1194"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="0.82s" begin="-0.68s" repeatCount="indefinite"/></path>
+<circle class="traveler" cx="1149" cy="198" r="5"><animate attributeName="cx" values="1149;1190" dur="0.95s" begin="-0.68s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;1;0.25" dur="0.95s" begin="-0.68s" repeatCount="indefinite"/></circle>
+<circle class="traveler secondary" cx="1149" cy="198" r="3.3"><animate attributeName="cx" values="1149;1190" dur="0.95s" begin="-1.13s" repeatCount="indefinite"/></circle><g><rect class="node " x="22" y="142" width="180" height="112" rx="15"/><path d="M38 156H186" stroke="#AA8529" stroke-opacity=".38"/><text class="num" x="40" y="177">01 / DISCOVER</text><text class="label" x="112" y="210" text-anchor="middle">IDEA</text><text class="detail" x="112" y="233" text-anchor="middle">Define the problem</text></g>
+<g><rect class="node " x="257" y="142" width="180" height="112" rx="15"/><path d="M273 156H421" stroke="#AA8529" stroke-opacity=".38"/><text class="num" x="275" y="177">02 / UNDERSTAND</text><text class="label" x="347" y="210" text-anchor="middle">RESEARCH</text><text class="detail" x="347" y="233" text-anchor="middle">Check context &amp; evidence</text></g>
+<g><rect class="node " x="492" y="142" width="180" height="112" rx="15"/><path d="M508 156H656" stroke="#AA8529" stroke-opacity=".38"/><text class="num" x="510" y="177">03 / ARCHITECT</text><text class="label" x="582" y="210" text-anchor="middle">DESIGN</text><text class="detail" x="582" y="233" text-anchor="middle">Plan interfaces &amp; risks</text></g>
+<g><rect class="node " x="727" y="142" width="180" height="112" rx="15"/><path d="M743 156H891" stroke="#AA8529" stroke-opacity=".38"/><text class="num" x="745" y="177">04 / IMPLEMENT</text><text class="label" x="817" y="210" text-anchor="middle">BUILD</text><text class="detail" x="817" y="233" text-anchor="middle">Integrate the system</text></g>
+<g><rect class="node highlight" x="962" y="142" width="180" height="112" rx="15"/><path d="M978 156H1126" stroke="#AA8529" stroke-opacity=".38"/><text class="num" x="980" y="177">05 / QUALITY</text><text class="label" x="1052" y="210" text-anchor="middle">VERIFY</text><text class="detail" x="1052" y="233" text-anchor="middle">Test · review · validate</text></g>
+<g><rect class="node " x="1197" y="142" width="180" height="112" rx="15"/><path d="M1213 156H1361" stroke="#AA8529" stroke-opacity=".38"/><text class="num" x="1215" y="177">06 / IMPROVE</text><text class="label" x="1287" y="210" text-anchor="middle">EVOLVE</text><text class="detail" x="1287" y="233" text-anchor="middle">Learn &amp; refine</text></g><path class="blocked" d="M1052 254V302H700"/><rect class="blockedBox" x="300" y="302" width="800" height="60" rx="12"/><text class="blockedTitle" x="700" y="327" text-anchor="middle">FAILED / BLOCKED CHECK</text><text class="blockedText" x="700" y="347" text-anchor="middle">HOLD DELIVERY · DIAGNOSE · REVISE</text>
+<path d="M42 392H1358" stroke="url(#goldRail)" stroke-opacity=".55"/><text class="footer" x="700" y="417" text-anchor="middle">ACTIVE ROW SIGNALS ANIMATED · BLOCKED / FAILED ROUTES STATIC</text></svg>
