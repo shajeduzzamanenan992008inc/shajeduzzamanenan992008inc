@@ -15,8 +15,6 @@
         <br />
         <strong>STUDENT · INDEPENDENT DEVELOPER · AI &amp; SYSTEMS BUILDER</strong>
         <br /><br />
-
-        <br /><br />
         <strong>LEARN. BUILD. VERIFY. EVOLVE.</strong>
       </td>
     </tr>
