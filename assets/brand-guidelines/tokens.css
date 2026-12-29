@@ -1,0 +1,28 @@
+:root {
+  --brand-obsidian: #050505;
+  --brand-room-dark: #111111;
+  --brand-elevated-dark: #0D0D0E;
+  --brand-gold: #FFD600;
+  --brand-hover-gold: #FFDC64;
+  --brand-active-gold: #FFE04D;
+  --brand-light-brass: #EBD17A;
+  --brand-dark-brass: #AA8529;
+  --brand-firefly-yellow: #FFEA00;
+  --brand-gradient-gold: linear-gradient(135deg, #FFE04D 0%, #FFD600 40%, #AA8529 78%, #FFD600 100%);
+  --brand-font-display: 'Oxanium','Segoe UI',system-ui,sans-serif;
+  --brand-font-mono: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  --brand-glow: 0 0 24px #FFD60040;
+  --brand-space-1: 4px;
+  --brand-space-2: 8px;
+  --brand-space-3: 12px;
+  --brand-space-4: 16px;
+  --brand-space-5: 24px;
+  --brand-space-6: 32px;
+  --brand-space-7: 48px;
+  --brand-space-8: 64px;
+  --brand-space-9: 96px;
+  --brand-radius-sm: 4px;
+  --brand-radius-md: 8px;
+  --brand-radius-lg: 12px;
+  --brand-radius-xl: 24px;
+}
