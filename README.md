@@ -208,37 +208,37 @@ All **13 engineering workflows are displayed below**—none are hidden inside co
 
 ### 08 · API & INTEGRATION
 
-![API & INTEGRATION — animated gold engineering workflow](assets/readme/flowcharts/api-integration.svg)
+![API and INTEGRATION — animated gold engineering workflow](https://raw.githubusercontent.com/shajeduzzamanenan992008inc/shajeduzzamanenan992008inc/main/assets/readme/flowcharts/api-integration.svg?v=ba76819)
 
 <sub>Contract → authenticate → validate → integrate → resilience → observe</sub>
 
 ### 09 · ROBOTICS SAFE-CONTROL
 
-![ROBOTICS SAFE-CONTROL — animated gold engineering workflow](assets/readme/flowcharts/robotics-safe-control.svg)
+![ROBOTICS SAFE-CONTROL — animated gold engineering workflow](https://raw.githubusercontent.com/shajeduzzamanenan992008inc/shajeduzzamanenan992008inc/main/assets/readme/flowcharts/robotics-safe-control.svg?v=ba76819)
 
 <sub>Sense → classify → decide → interlock → actuate → feedback</sub>
 
 ### 10 · MOBILE CONSENT & SECURITY
 
-![MOBILE CONSENT & SECURITY — animated gold engineering workflow](assets/readme/flowcharts/mobile-consent-security.svg)
+![MOBILE CONSENT and SECURITY — animated gold engineering workflow](https://raw.githubusercontent.com/shajeduzzamanenan992008inc/shajeduzzamanenan992008inc/main/assets/readme/flowcharts/mobile-consent-security.svg?v=ba76819)
 
 <sub>Purpose → disclose → consent → permission → process → revoke</sub>
 
 ### 11 · RELEASE READINESS
 
-![RELEASE READINESS — animated gold engineering workflow](assets/readme/flowcharts/release-readiness.svg)
+![RELEASE READINESS — animated gold engineering workflow](https://raw.githubusercontent.com/shajeduzzamanenan992008inc/shajeduzzamanenan992008inc/main/assets/readme/flowcharts/release-readiness.svg?v=ba76819)
 
 <sub>Freeze → quality → security → document → approve → release</sub>
 
 ### 12 · INCIDENT RESPONSE & RECOVERY
 
-![INCIDENT RESPONSE & RECOVERY — animated gold engineering workflow](assets/readme/flowcharts/incident-recovery.svg)
+![INCIDENT RESPONSE and RECOVERY — animated gold engineering workflow](https://raw.githubusercontent.com/shajeduzzamanenan992008inc/shajeduzzamanenan992008inc/main/assets/readme/flowcharts/incident-recovery.svg?v=ba76819)
 
 <sub>Detect → triage → contain → recover → verify → improve</sub>
 
 ### 13 · BACKUP & RESTORE
 
-![BACKUP & RESTORE — animated gold engineering workflow](assets/readme/flowcharts/backup-restore.svg)
+![BACKUP and RESTORE — animated gold engineering workflow](https://raw.githubusercontent.com/shajeduzzamanenan992008inc/shajeduzzamanenan992008inc/main/assets/readme/flowcharts/backup-restore.svg?v=ba76819)
 
 <sub>Select → snapshot → encrypt → store → restore → verify</sub>
 
