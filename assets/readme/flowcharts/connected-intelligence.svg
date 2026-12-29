@@ -1,14 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
-<title id="t">Connected intelligence workflow</title><desc id="d">A conceptual flow from user intent to orchestration, specialist capabilities, verification and delivery. A failed verification path returns for revision.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#AA8529"/><stop offset=".55" stop-color="#FFE04D"/><stop offset="1" stop-color="#FFD600"/></linearGradient><style>.n{fill:#0D0D0E;stroke:#AA8529;stroke-width:2}.h{fill:#FFD600;font:700 18px Arial,sans-serif}.p{fill:#EBD17A;font:13px Arial,sans-serif}.edge{fill:none;stroke:url(#g);stroke-width:3;stroke-dasharray:8 8;animation:dash 6s linear infinite}.stop{fill:none;stroke:#AA8529;stroke-width:2;stroke-dasharray:3 7;opacity:.65}@keyframes dash{to{stroke-dashoffset:-160}}@media(prefers-reduced-motion:reduce){.edge{animation:none;stroke-dasharray:none}}</style></defs>
-<rect width="1200" height="430" rx="22" fill="#050505"/><text x="600" y="48" text-anchor="middle" class="h" font-size="22">CONNECTED INTELLIGENCE · CONCEPTUAL ARCHITECTURE</text>
-<g class="edge"><path d="M210 165H330M500 165H620M790 165H910"/></g>
-<rect class="n" x="40" y="112" width="170" height="106" rx="15"/><text class="h" x="125" y="153" text-anchor="middle">USER INTENT</text><text class="p" x="125" y="180" text-anchor="middle">Goal · Context · Scope</text>
-<rect class="n" x="330" y="112" width="170" height="106" rx="15"/><text class="h" x="415" y="153" text-anchor="middle">ORCHESTRATE</text><text class="p" x="415" y="180" text-anchor="middle">Plan · Route · Coordinate</text>
-<rect class="n" x="620" y="112" width="170" height="106" rx="15"/><text class="h" x="705" y="153" text-anchor="middle">SPECIALISTS</text><text class="p" x="705" y="180" text-anchor="middle">AI · Tools · APIs · Data</text>
-<rect class="n" x="910" y="112" width="240" height="106" rx="15"/><text class="h" x="1030" y="153" text-anchor="middle">VERIFY &amp; DELIVER</text><text class="p" x="1030" y="180" text-anchor="middle">Test · Review · Explain</text>
-<path class="edge" d="M705 218V282H415V218"/><text class="p" x="560" y="270" text-anchor="middle">Context and results return to orchestration</text>
-<path class="stop" d="M1030 218V335H705V218"/><text class="p" x="865" y="325" text-anchor="middle">Verification failed: hold delivery and revise</text>
-<text class="p" x="600" y="390" text-anchor="middle">Conceptual profile illustration — not a claim that every capability is deployed in one production system.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Animated connected intelligence workflow</title>
+  <desc id="desc">A conceptual workflow from user intent through orchestration, specialist capabilities, verification and delivery. Gold signals animate on active routes. Failed verification is a static hold-and-revise branch.</desc>
+  <defs>
+    <linearGradient id="goldFlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#AA8529"/>
+      <stop offset=".5" stop-color="#FFE04D"/>
+      <stop offset="1" stop-color="#FFD600"/>
+    </linearGradient>
+    <filter id="goldGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="staticArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#AA8529"/>
+    </marker>
+    <style>
+      .bg{fill:#050505}
+      .frame{fill:none;stroke:#AA8529;stroke-opacity:.48;stroke-width:1}
+      .eyebrow{fill:#EBD17A;font:600 12px Arial,sans-serif;letter-spacing:3px}
+      .heading{fill:#FFD600;font:700 22px Arial,sans-serif;letter-spacing:2px}
+      .node{fill:#0D0D0E;stroke:#AA8529;stroke-width:1.8}
+      .nodeHot{stroke:#FFD600;stroke-width:2.2}
+      .num{fill:#AA8529;font:700 12px Arial,sans-serif;letter-spacing:1.3px}
+      .label{fill:#FFE04D;font:700 16px Arial,sans-serif;letter-spacing:.8px}
+      .detail{fill:#EBD17A;font:12px Arial,sans-serif}
+      .track{fill:none;stroke:#AA8529;stroke-opacity:.58;stroke-width:3;stroke-linecap:round}
+      .signal{fill:none;stroke:url(#goldFlow);stroke-width:3.2;stroke-dasharray:7 13;stroke-linecap:round;animation:signalTravel 2.8s linear infinite;filter:url(#goldGlow)}
+      .signalDelay{animation-delay:-1.4s}
+      .pulse{fill:#FFE04D;filter:url(#goldGlow)}
+      .feedback{fill:none;stroke:url(#goldFlow);stroke-width:2.8;stroke-dasharray:6 12;stroke-linecap:round;animation:signalTravel 3.4s linear infinite}
+      .blocked{fill:none;stroke:#AA8529;stroke-width:2;stroke-dasharray:4 8;opacity:.8;marker-end:url(#staticArrow)}
+      .blockedBox{fill:#111111;stroke:#AA8529;stroke-width:1.5}
+      .blockedText{fill:#EBD17A;font:700 12px Arial,sans-serif;letter-spacing:1px}
+      .footer{fill:#AA8529;font:600 11px Arial,sans-serif;letter-spacing:2px}
+      @keyframes signalTravel{to{stroke-dashoffset:-170}}
+      @media(prefers-reduced-motion:reduce){.signal,.feedback{animation:none;stroke-dasharray:none}.pulse{display:none}}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="430" rx="24"/>
+  <rect class="frame" x="18" y="18" width="1164" height="394" rx="18"/>
+  <text class="eyebrow" x="600" y="46" text-anchor="middle">A CONCEPTUAL MODEL FOR CONNECTED SYSTEMS</text>
+  <text class="heading" x="600" y="70" text-anchor="middle">CONNECTED INTELLIGENCE WORKFLOW</text>
+
+  <path class="track" d="M225 166H280 M470 166H525 M715 166H770 M960 166H1015"/>
+  <path class="signal" d="M225 166H280 M470 166H525 M715 166H770 M960 166H1015"/>
+  <circle class="pulse" r="4"><animateMotion dur="1.3s" repeatCount="indefinite" path="M225 166H280"/></circle>
+  <circle class="pulse" r="4"><animateMotion dur="1.3s" begin="-.3s" repeatCount="indefinite" path="M470 166H525"/></circle>
+  <circle class="pulse" r="4"><animateMotion dur="1.3s" begin="-.6s" repeatCount="indefinite" path="M715 166H770"/></circle>
+  <circle class="pulse" r="4"><animateMotion dur="1.3s" begin="-.9s" repeatCount="indefinite" path="M960 166H1015"/></circle>
+
+  <g>
+    <rect class="node" x="35" y="112" width="190" height="108" rx="14"/>
+    <text class="num" x="53" y="136">01 / INPUT</text>
+    <text class="label" x="130" y="169" text-anchor="middle">USER INTENT</text>
+    <text class="detail" x="130" y="192" text-anchor="middle">Goal · Context · Scope</text>
+  </g>
+  <g>
+    <rect class="node" x="280" y="112" width="190" height="108" rx="14"/>
+    <text class="num" x="298" y="136">02 / COORDINATION</text>
+    <text class="label" x="375" y="169" text-anchor="middle">ORCHESTRATE</text>
+    <text class="detail" x="375" y="192" text-anchor="middle">Plan · Route · Coordinate</text>
+  </g>
+  <g>
+    <rect class="node" x="525" y="112" width="190" height="108" rx="14"/>
+    <text class="num" x="543" y="136">03 / EXECUTION</text>
+    <text class="label" x="620" y="169" text-anchor="middle">SPECIALISTS</text>
+    <text class="detail" x="620" y="192" text-anchor="middle">AI · Tools · APIs · Data</text>
+  </g>
+  <g>
+    <rect class="node nodeHot" x="770" y="112" width="190" height="108" rx="14"/>
+    <text class="num" x="788" y="136">04 / ASSURANCE</text>
+    <text class="label" x="865" y="169" text-anchor="middle">VERIFICATION</text>
+    <text class="detail" x="865" y="192" text-anchor="middle">Test · Review · Validate</text>
+  </g>
+  <g>
+    <rect class="node" x="1015" y="112" width="150" height="108" rx="14"/>
+    <text class="num" x="1031" y="136">05 / RESULT</text>
+    <text class="label" x="1090" y="169" text-anchor="middle">DELIVERY</text>
+    <text class="detail" x="1090" y="192" text-anchor="middle">Explain · Release</text>
+  </g>
+
+  <path class="feedback track" d="M620 220V286H375V220"/>
+  <path class="feedback" d="M620 220V286H375V220"/>
+  <circle class="pulse" r="4"><animateMotion dur="2.5s" repeatCount="indefinite" path="M620 220V286H375V220"/></circle>
+  <text class="detail" x="497" y="310" text-anchor="middle">Context and results feed the next orchestration cycle</text>
+
+  <path class="blocked" d="M865 220V350H760"/>
+  <rect class="blockedBox" x="430" y="328" width="330" height="42" rx="10"/>
+  <text class="blockedText" x="595" y="354" text-anchor="middle">FAILED CHECK → HOLD DELIVERY · REVISE</text>
+  <text class="footer" x="600" y="397" text-anchor="middle">ACTIVE ROUTES ANIMATED  ·  BLOCKED ROUTE STATIC</text>
 </svg>

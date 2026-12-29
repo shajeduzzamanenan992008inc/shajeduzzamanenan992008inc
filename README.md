@@ -170,8 +170,8 @@ I believe good engineering means more than making a feature work once. It means 
 ### Engineering workflow
 
 <div align="center">
-  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Idea, research, design, build, verify, and evolve workflow" width="100%" />
-  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Gold engineering lifecycle flowchart" width="100%" />
+  <strong>ENGINEERING DELIVERY LIFECYCLE</strong><br/>
+  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Animated gold workflow: idea, research, design, build, verify, evolve; blocked checks remain static" width="100%" />
 </div>
 
 ### Connected intelligence — high-level model
@@ -186,10 +186,24 @@ I believe good engineering means more than making a feature work once. It means 
   <img src="assets/headers/05-github-activity.svg" alt="GitHub Activity" width="100%" />
 </div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shajeduzzamanenan992008inc&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=050505&title_color=FFD600&icon_color=EBD17A&text_color=EBD17A&border_color=AA8529" alt="GitHub profile statistics" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shajeduzzamanenan992008inc&layout=compact&hide_border=true&langs_count=8&bg_color=050505&title_color=FFD600&text_color=EBD17A&border_color=AA8529" alt="Most used languages" height="180" />
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="top" width="50%">
+        <strong>PROFILE STATISTICS</strong><br/>
+        <a href="https://github.com/shajeduzzamanenan992008inc">
+          <img src="https://github-stats-extended.vercel.app/api?username=shajeduzzamanenan992008inc&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true&amp;bg_color=050505&amp;title_color=FFD600&amp;icon_color=EBD17A&amp;text_color=EBD17A&amp;border_color=AA8529&amp;card_width=440" alt="GitHub profile statistics: repositories, stars, commits and rank" width="100%" />
+        </a>
+      </td>
+      <td align="center" valign="top" width="50%">
+        <strong>MOST USED LANGUAGES</strong><br/>
+        <a href="https://github.com/shajeduzzamanenan992008inc?tab=repositories">
+          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shajeduzzamanenan992008inc&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;bg_color=050505&amp;title_color=FFD600&amp;text_color=EBD17A&amp;border_color=AA8529&amp;card_width=440" alt="Most used programming languages across public repositories" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shajeduzzamanenan992008inc&hide_border=true&background=050505&ring=FFD600&fire=FFEA00&currStreakLabel=FFD600&sideLabels=EBD17A&dates=AA8529&currStreakNum=FFE04D&sideNums=FFE04D" alt="GitHub contribution streak" width="75%" />
   <br />
