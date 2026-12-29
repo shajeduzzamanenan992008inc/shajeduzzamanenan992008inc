@@ -119,28 +119,28 @@ I believe good engineering means more than making a feature work once. It means 
 **Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-FFD600?style=for-the-badge&logo=python&logoColor=050505" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-FFD600?style=for-the-badge&logo=typescript&logoColor=050505" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-FFD600?style=for-the-badge&logo=javascript&logoColor=050505" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Kotlin-FFD600?style=for-the-badge&logo=kotlin&logoColor=050505" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-FFD600?style=for-the-badge&logo=openjdk&logoColor=050505" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-FFD600?style=for-the-badge&logo=cplusplus&logoColor=050505" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-FFD600?style=for-the-badge&amp;logo=python&amp;logoColor=050505" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-FFD600?style=for-the-badge&amp;logo=typescript&amp;logoColor=050505" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-FFD600?style=for-the-badge&amp;logo=javascript&amp;logoColor=050505" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Kotlin-FFD600?style=for-the-badge&amp;logo=kotlin&amp;logoColor=050505" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Java-FFD600?style=for-the-badge&amp;logo=openjdk&amp;logoColor=050505" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-FFD600?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=050505" alt="C++" />
 </p>
 
 **Frameworks, platforms & infrastructure**
 
 <p>
-  <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=FFD600" alt="Flask" />
-  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=FFD600" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=FFD600" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=FFD600" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=FFD600" alt="Android" />
-  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=protocols.io&logoColor=FFD600" alt="MCP" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=FFD600" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=FFD600" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=FFD600" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FFD600" alt="Linux" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions&logoColor=FFD600" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&amp;logo=flask&amp;logoColor=FFD600" alt="Flask" />
+  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&amp;logo=fastapi&amp;logoColor=FFD600" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&amp;logo=react&amp;logoColor=FFD600" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=FFD600" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&amp;logo=android&amp;logoColor=FFD600" alt="Android" />
+  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&amp;logo=protocols.io&amp;logoColor=FFD600" alt="MCP" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&amp;logo=postgresql&amp;logoColor=FFD600" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&amp;logo=sqlite&amp;logoColor=FFD600" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&amp;logo=docker&amp;logoColor=FFD600" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&amp;logo=linux&amp;logoColor=FFD600" alt="Linux" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&amp;logo=githubactions&amp;logoColor=FFD600" alt="GitHub Actions" />
 </p>
 
 <p align="center">
@@ -271,9 +271,9 @@ All **13 engineering workflows are displayed below**—none are hidden inside co
   </table>
 </div>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shajeduzzamanenan992008inc&hide_border=true&background=050505&ring=FFD600&fire=FFEA00&currStreakLabel=FFD600&sideLabels=EBD17A&dates=AA8529&currStreakNum=FFE04D&sideNums=FFE04D" alt="GitHub contribution streak" width="75%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shajeduzzamanenan992008inc&amp;hide_border=true&amp;background=050505&amp;ring=FFD600&amp;fire=FFEA00&amp;currStreakLabel=FFD600&amp;sideLabels=EBD17A&amp;dates=AA8529&amp;currStreakNum=FFE04D&amp;sideNums=FFE04D" alt="GitHub contribution streak" width="75%" />
   <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shajeduzzamanenan992008inc&bg_color=050505&color=FFD600&line=AA8529&point=FFE04D&area_color=111111&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shajeduzzamanenan992008inc&amp;bg_color=050505&amp;color=FFD600&amp;line=AA8529&amp;point=FFE04D&amp;area_color=111111&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
 </p>
 <p align="center"><sub>Activity cards are generated from public GitHub data by third-party services; temporary service limits or outages may affect their display.</sub></p>
 
