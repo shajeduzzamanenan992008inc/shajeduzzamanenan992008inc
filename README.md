@@ -47,7 +47,7 @@ I believe good engineering means more than making a feature work once. It means 
 <div align="center">
   <img src="assets/readme/founder.svg" alt="Founder and Builder — Shajeduzzaman Enan" width="100%" />
   <img src="assets/readme/mission.svg" alt="Learn, create, engineer, verify, evolve" width="100%" />
-  <img src="assets/readme/pillars.svg" alt="Core engineering pillars" width="100%" />
+  <img src="assets/pillars.svg" alt="Core engineering pillars" width="100%" />
 </div>
 
 - **I build:** AI-powered tools, automation systems, APIs, mobile apps, and hardware-integrated prototypes.
@@ -118,7 +118,7 @@ I believe good engineering means more than making a feature work once. It means 
 </div>
 
 <p align="center">
-  <img src="assets/readme/instruments.svg" alt="Programming, developer tools, APIs, databases, and hardware" width="100%" />
+  <img src="assets/instruments.svg" alt="Programming, developer tools, APIs, databases, and hardware" width="100%" />
 </p>
 
 **Languages**
@@ -150,7 +150,7 @@ I believe good engineering means more than making a feature work once. It means 
 
 <p align="center">
   <img src="assets/hardware-row.svg" alt="Hardware interests including ESP32 and Arduino" width="100%" />
-  <img src="assets/readme/badges.svg" alt="AI, MCP, software engineering, automation, mobile, robotics, and embedded systems" width="100%" />
+  <img src="assets/badges.svg" alt="AI, MCP, software engineering, automation, mobile, robotics, and embedded systems" width="100%" />
 </p>
 
 <img src="assets/readme/divider.svg" alt="" width="100%" />
@@ -170,7 +170,7 @@ I believe good engineering means more than making a feature work once. It means 
 ### Engineering workflow
 
 <div align="center">
-  <img src="assets/build-cycle.svg" alt="Idea, research, design, build, verify, and evolve workflow" width="100%" />
+  <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Idea, research, design, build, verify, and evolve workflow" width="100%" />
   <img src="assets/readme/flowcharts/engineering-lifecycle.svg" alt="Gold engineering lifecycle flowchart" width="100%" />
 </div>
 
