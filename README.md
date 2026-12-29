@@ -4,7 +4,7 @@
   <table border="2" bordercolor="#AA8529" cellpadding="12" cellspacing="0">
     <tr>
       <td align="center" valign="middle" width="30%">
-        <img src="assets/brand/profile-photo.jpg" alt="Shajeduzzaman Enan — personal portrait" width="220" />
+        <table border="2" bordercolor="#FFD600" cellpadding="5" cellspacing="0"><tr><td align="center"><img src="assets/brand/profile-photo.jpg" alt="Shajeduzzaman Enan — personal portrait" width="220" /></td></tr></table><img src="assets/readme/divider-pulse.svg" alt="" width="100%" />
         <br />
         <sub><strong>FOUNDER &amp; BUILDER</strong></sub>
       </td>
