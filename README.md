@@ -177,7 +177,7 @@ Reusable, profile-level engineering maps. Animated gold signals show active exec
 </div>
 
 <details>
-  <summary><strong>Explore five additional engineering workflows</strong></summary>
+  <summary><strong>Explore eleven additional engineering workflows</strong></summary>
   <br/>
   <div align="center">
     <strong>03 · SOFTWARE DELIVERY</strong><br/>
@@ -194,6 +194,24 @@ Reusable, profile-level engineering maps. Animated gold signals show active exec
     <br/>
     <strong>07 · AI TOOL LIFECYCLE</strong><br/>
     <img src="assets/readme/flowcharts/ai-tool-lifecycle.svg" alt="Animated AI tool lifecycle: discover, specify, implement, sandbox, verify and register" width="100%" />
+    <br/>
+    <strong>08 · API &amp; INTEGRATION</strong><br/>
+    <img src="assets/readme/flowcharts/api-integration.svg" alt="API integration workflow with animated gold connectors and a static invalid request branch" width="100%" />
+    <br/>
+    <strong>09 · ROBOTICS SAFE-CONTROL</strong><br/>
+    <img src="assets/readme/flowcharts/robotics-safe-control.svg" alt="Robotics safe-control workflow with animated gold signals and a static unsafe stop path" width="100%" />
+    <br/>
+    <strong>10 · MOBILE CONSENT &amp; SECURITY</strong><br/>
+    <img src="assets/readme/flowcharts/mobile-consent-security.svg" alt="Mobile consent and security workflow with a static denied or revoked consent path" width="100%" />
+    <br/>
+    <strong>11 · RELEASE READINESS</strong><br/>
+    <img src="assets/readme/flowcharts/release-readiness.svg" alt="Release readiness workflow with a static failed quality or security gate" width="100%" />
+    <br/>
+    <strong>12 · INCIDENT RESPONSE &amp; RECOVERY</strong><br/>
+    <img src="assets/readme/flowcharts/incident-recovery.svg" alt="Incident response workflow with a static unverified recovery route" width="100%" />
+    <br/>
+    <strong>13 · BACKUP &amp; RESTORE</strong><br/>
+    <img src="assets/readme/flowcharts/backup-restore.svg" alt="Backup and restore workflow with a static integrity failure route" width="100%" />
   </div>
   <p><a href="assets/readme/flowcharts/README.md">↗ View the engineering workflow asset guide</a></p>
 </details>
